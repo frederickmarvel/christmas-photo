@@ -8,5 +8,6 @@ window.PHOTO_FOLDERS = [
   { date: "2026-12-23", photographer: "Aries Sutanto", label: "GKYMB Natal 23 Dec 2026", url: "https://drive.google.com/drive/folders/1-I00EPS6YCiJuuGT-BAfXCaZX06hkQ6R", addedAt: "2026-12-24T04:12:33Z" },
   { date: "2026-12-23", photographer: "Crystal Gracia", label: "New Me Natal 2026 - Crystal", url: "https://drive.google.com/drive/folders/1APRtd3yiyqhoyiKshO8AgQErXE2UIUCI", addedAt: "2026-12-24T04:12:33Z" },
   { date: "2026-12-23", photographer: "William Darmawan", label: "Christmas Day 1 - New Me - 23.12.26 - Wede", url: "https://drive.google.com/drive/folders/1wwjGsXhcFZ-NuQEoRX5E96qgysm0qtMy", addedAt: "2026-12-24T04:12:33Z" },
-  { date: "2026-12-23", photographer: "Felix Siauw", label: "X'mas GKY Mabes 2026", url: "https://drive.google.com/drive/folders/1GhdjUQC8tkqij8ogZGc7TalLlnC4Zg3l?usp=sharing", addedAt: "2026-12-24T06:26:40Z" }
+  { date: "2026-12-23", photographer: "Felix Siauw", label: "X'mas GKY Mabes 2026", url: "https://drive.google.com/drive/folders/1GhdjUQC8tkqij8ogZGc7TalLlnC4Zg3l?usp=sharing", addedAt: "2026-12-24T06:26:40Z" },
+  { date: "2026-12-23", photographer: "Stephen Pratanto", label: "23 DES - GKY MABES CHRISTMAS 2026", url: "https://drive.google.com/drive/folders/1UAPmRDKRZgQHcSsyEKaSJHWRMpWj6H6E", addedAt: "2026-12-24T15:40:23Z" }
 ];
