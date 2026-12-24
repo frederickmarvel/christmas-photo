@@ -50,6 +50,12 @@ main{padding:24px 0 36px}.toolbar{display:flex;gap:12px;align-items:center;justi
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 
+/* Recent link updates: quiet, responsive and independent of Drive permissions. */
+.updates{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:#fffaf0;border:1px solid #e8d7b8;border-radius:10px;padding:11px 14px;margin:0 0 18px}
+.updates[hidden]{display:none}.updates-main{display:flex;gap:8px;align-items:center;flex-wrap:wrap;min-width:0}.updates-main strong{font-size:13px;color:var(--wine)}.updates-summary{font-size:12px;color:#6a583e}.updated-time{font-size:12px;color:var(--muted);line-height:1.5}
+.folder-info .name-line{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}.name-line strong{min-width:0}.new-badge{display:inline-flex;align-items:center;border-radius:4px;background:#f5e6bd;color:#74501b;padding:2px 5px;font:750 10px/1.3 system-ui,sans-serif;letter-spacing:.04em;white-space:nowrap;flex:none}
+.folder.is-new{border-color:#e8d7b8}.new-badge.changed{background:#f4e1dd;color:var(--wine)}
+@media(max-width:640px){.updates{gap:5px;padding:10px 12px}.updated-time{width:100%;font-size:11px}.updates-main{gap:6px}.name-line{row-gap:3px}.new-badge{font-size:9px}}
 </style>
 <!-- Vercel Web Analytics (enable in project settings) -->
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
@@ -62,6 +68,7 @@ main{padding:24px 0 36px}.toolbar{display:flex;gap:12px;align-items:center;justi
 <div class="intro"><div class="hero-copy"><p class="eyebrow">23–24 DESEMBER 2026</p><h1>Dokumentasi<br>Perayaan Natal 2026</h1><p class="desc">Berikut Link Google Drive dari para fotografer, Link akan diupdate secara berkala</p></div><div class="art"><img src="christmas-art-hd.webp" alt="New Me: karakter benih tumbuh dengan ornamen Natal emas" width="1448" height="1086" decoding="async" fetchpriority="high"></div></div></div>
 </header>
 <main class="wrap">
+<div class="updates" id="updates" hidden><div class="updates-main"><strong>Link Terbaru</strong><span class="updates-summary" id="updates-summary"></span></div><div class="updated-time">Terakhir diperbarui: <time id="updated-time"></time></div></div>
 <div class="toolbar"><nav class="dates" aria-label="Pilih hari"><a href="#23-desember">23 Des</a><a href="#24-desember">24 Des</a></nav><input type="search" class="search" id="search" placeholder="Cari fotografer…" aria-label="Cari fotografer atau folder" autocomplete="off"></div>
 <section class="day" id="23-desember"><div class="dayhead"><div><div class="date-label">Rabu · Hari 01</div><h2>23 Desember</h2></div><span class="count" id="count-23" aria-live="polite">0 folder</span></div><div class="list" id="list-23"></div></section>
 <section class="day" id="24-desember"><div class="dayhead"><div><div class="date-label">Kamis · Hari 02</div><h2>24 Desember</h2></div><span class="count" id="count-24" aria-live="polite">0 folder</span></div><div class="list" id="list-24"></div></section>
@@ -75,10 +82,29 @@ main{padding:24px 0 36px}.toolbar{display:flex;gap:12px;align-items:center;justi
 const folderIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h5l3 3h6a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/><path d="M3 9h18"/></svg>';
 function validURL(s) { try { const u=new URL(s); return u.protocol==="https:" && u.hostname==="drive.google.com" ? u.href : null; } catch { return null; } }
 const rows=(Array.isArray(window.PHOTO_FOLDERS)?window.PHOTO_FOLDERS:[]).filter(r=>r&&["2026-12-23","2026-12-24"].includes(r.date)&&validURL(r.url)&&typeof r.photographer==="string"&&r.photographer.trim());
+const recentWindow=48*60*60*1000;
+const parseStamp=value=>typeof value==="string"&&Number.isFinite(Date.parse(value))?Date.parse(value):0;
+const changedAt=r=>Math.max(parseStamp(r.addedAt),parseStamp(r.updatedAt));
+const isRecent=(stamp,now)=>stamp>0&&stamp<=now&&now-stamp<recentWindow;
+const fmt=new Intl.DateTimeFormat("id-ID",{timeZone:"Asia/Jakarta",day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+function displayStamp(stamp){return fmt.format(new Date(stamp))+" WIB";}
+function refreshUpdates(now){
+ const stamps=rows.map(changedAt).filter(stamp=>stamp>0&&stamp<=now);
+ const last=stamps.length?Math.max(...stamps):0;
+ const banner=document.getElementById("updates");
+ banner.hidden=!last;
+ if(!last)return;
+ const recent=rows.filter(r=>isRecent(changedAt(r),now)).length;
+ document.getElementById("updates-summary").textContent=recent?recent+" link baru/diperbarui dalam 48 jam":"Belum ada link baru dalam 48 jam";
+ const time=document.getElementById("updated-time");
+ time.dateTime=new Date(last).toISOString();time.textContent=displayStamp(last);
+}
 function render(){
+ const now=Date.now();
+ refreshUpdates(now);
  const search=document.getElementById("search").value.trim().toLocaleLowerCase("id");
  for(const day of ["23","24"]){
-  const list=document.getElementById("list-"+day), all=rows.filter(r=>r.date==="2026-12-"+day), visible=all.filter(r=>(r.photographer+" "+(r.label||"")).toLocaleLowerCase("id").includes(search));
+  const list=document.getElementById("list-"+day), all=rows.filter(r=>r.date==="2026-12-"+day).sort((a,b)=>changedAt(b)-changedAt(a)), visible=all.filter(r=>(r.photographer+" "+(r.label||"")).toLocaleLowerCase("id").includes(search));
   document.getElementById("count-"+day).textContent=search?visible.length+" / "+all.length+" folder":all.length+" folder";
   list.replaceChildren();
   if(!visible.length){const e=document.createElement("div");e.className="empty";e.textContent=all.length?"Tidak ada folder yang cocok.":"Link foto belum ditambahkan.";list.append(e);continue;}
@@ -88,7 +114,17 @@ function render(){
    const info=document.createElement("div");info.className="folder-info";
    const name=document.createElement("strong");name.textContent=r.photographer;
    const label=document.createElement("small");label.textContent=r.label||"Folder foto";
-   info.append(name,label);
+   const nameLine=document.createElement("div");nameLine.className="name-line";nameLine.append(name);
+   const added=parseStamp(r.addedAt), changed=parseStamp(r.updatedAt);
+   if(isRecent(added,now)||isRecent(changed,now)){
+    const badge=document.createElement("span");badge.className="new-badge";
+    const newLink=isRecent(added,now);badge.textContent=newLink?"NEW":"UPDATED";
+    badge.setAttribute("aria-label",newLink?"Link baru":"Link diperbarui");
+    badge.title=(newLink?"Link ditambahkan: ":"Link diperbarui: ")+displayStamp(newLink?added:changed);
+    if(!newLink)badge.classList.add("changed");
+    item.classList.add("is-new");nameLine.append(badge);
+   }
+   info.append(nameLine,label);
    const a=document.createElement("a");a.className="open";a.href=validURL(r.url);a.target="_blank";a.rel="noopener noreferrer";a.textContent="Buka Drive ↗";a.setAttribute("aria-label","Buka Drive "+r.photographer+" tanggal "+day+" Desember");
    item.append(icon,info,a);list.append(item);
   }
