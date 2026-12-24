@@ -104,7 +104,7 @@ function render(){
  refreshUpdates(now);
  const search=document.getElementById("search").value.trim().toLocaleLowerCase("id");
  for(const day of ["23","24"]){
-  const list=document.getElementById("list-"+day), all=rows.filter(r=>r.date==="2026-12-"+day).sort((a,b)=>changedAt(b)-changedAt(a)), visible=all.filter(r=>(r.photographer+" "+(r.label||"")).toLocaleLowerCase("id").includes(search));
+  const list=document.getElementById("list-"+day), all=rows.filter(r=>r.date==="2026-12-"+day).sort((a,b)=>a.photographer.localeCompare(b.photographer,"id",{sensitivity:"base"})||changedAt(b)-changedAt(a)), visible=all.filter(r=>(r.photographer+" "+(r.label||"")).toLocaleLowerCase("id").includes(search));
   document.getElementById("count-"+day).textContent=search?visible.length+" / "+all.length+" folder":all.length+" folder";
   list.replaceChildren();
   if(!visible.length){const e=document.createElement("div");e.className="empty";e.textContent=all.length?"Tidak ada folder yang cocok.":"Link foto belum ditambahkan.";list.append(e);continue;}
