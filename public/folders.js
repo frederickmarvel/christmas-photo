@@ -12,5 +12,8 @@ window.PHOTO_FOLDERS = [
   { date: "2026-12-23", photographer: "Stephen Pratanto", label: "23 DES - GKY MABES CHRISTMAS 2026", url: "https://drive.google.com/drive/folders/1UAPmRDKRZgQHcSsyEKaSJHWRMpWj6H6E", addedAt: "2026-12-24T15:40:23Z" },
   { date: "2026-12-24", photographer: "Aries Sutanto", label: "GKYMB Natal 24 Dec 2026", url: "https://drive.google.com/drive/folders/1MJ2dy9-N07F1tesMcINZ5sBZBxWeQL8b", addedAt: "2026-12-24T16:49:37Z", updatedAt: "2026-12-24T17:03:50Z" },
   { date: "2026-12-24", photographer: "Kevin Ling", label: "20261224 Christmas Celebration", url: "https://drive.google.com/drive/folders/1ie_r6e9rZlo4M7g4MiIKNQcPUEQRepwW", addedAt: "2026-12-24T23:56:50Z" },
-  { date: "2026-12-24", photographer: "William Darmawan", label: "Christmas Day 2 - New Me - 24.12.26 - Wede", url: "https://drive.google.com/drive/folders/1TocToTjXaEmzd6sqTCEuFW-ItpQS1R-O", addedAt: "2026-12-25T07:33:59Z" }
+  { date: "2026-12-24", photographer: "William Darmawan", label: "Christmas Day 2 - New Me - 24.12.26 - Wede", url: "https://drive.google.com/drive/folders/1TocToTjXaEmzd6sqTCEuFW-ItpQS1R-O", addedAt: "2026-12-25T07:33:59Z" },
+  { date: "2026-12-24", photographer: "Clara Natashia", label: "24 Desember", url: "https://drive.google.com/drive/folders/1e9e8KB6if3GMSlvWjqipOu1xvGc904G0?usp=drive_link", addedAt: "2026-12-25T11:48:51Z" },
+  { date: "2026-12-25", photographer: "Clara Natashia", label: "25 Desember", url: "https://drive.google.com/drive/folders/1V0Ho38x711cYoncf-gYuB8HTkEtsl3yZ?usp=sharing", addedAt: "2026-12-25T11:48:51Z" },
+  { date: "2026-12-23", photographer: "Novia", label: "New Me 2026 by @noviawalks", url: "https://drive.google.com/drive/folders/1YTbiZV5ytpdQIntYTtKNx9YbTS9fjG--?usp=sharing", addedAt: "2026-12-25T11:48:51Z" }
 ];
