@@ -11,5 +11,6 @@ window.PHOTO_FOLDERS = [
   { date: "2026-12-23", photographer: "Felix Siauw", label: "X'mas GKY Mabes 2026", url: "https://drive.google.com/drive/folders/1GhdjUQC8tkqij8ogZGc7TalLlnC4Zg3l?usp=sharing", addedAt: "2026-12-24T06:26:40Z" },
   { date: "2026-12-23", photographer: "Stephen Pratanto", label: "23 DES - GKY MABES CHRISTMAS 2026", url: "https://drive.google.com/drive/folders/1UAPmRDKRZgQHcSsyEKaSJHWRMpWj6H6E", addedAt: "2026-12-24T15:40:23Z" },
   { date: "2026-12-24", photographer: "Aries Sutanto", label: "GKYMB Natal 24 Dec 2026", url: "https://drive.google.com/drive/folders/1MJ2dy9-N07F1tesMcINZ5sBZBxWeQL8b", addedAt: "2026-12-24T16:49:37Z", updatedAt: "2026-12-24T17:03:50Z" },
-  { date: "2026-12-24", photographer: "Kevin Ling", label: "20261224 Christmas Celebration", url: "https://drive.google.com/drive/folders/1ie_r6e9rZlo4M7g4MiIKNQcPUEQRepwW", addedAt: "2026-12-24T23:56:50Z" }
+  { date: "2026-12-24", photographer: "Kevin Ling", label: "20261224 Christmas Celebration", url: "https://drive.google.com/drive/folders/1ie_r6e9rZlo4M7g4MiIKNQcPUEQRepwW", addedAt: "2026-12-24T23:56:50Z" },
+  { date: "2026-12-24", photographer: "William Darmawan", label: "Christmas Day 2 - New Me - 24.12.26 - Wede", url: "https://drive.google.com/drive/folders/1TocToTjXaEmzd6sqTCEuFW-ItpQS1R-O", addedAt: "2026-12-25T07:33:59Z" }
 ];
