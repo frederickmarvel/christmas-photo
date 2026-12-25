@@ -38,7 +38,7 @@ main{padding:24px 0 36px}.toolbar{display:flex;gap:12px;align-items:center;justi
  .top p.desc{font-size:14px;line-height:1.55;margin:0}.hero-copy{width:100%}
  .eyebrow{font-size:10px;margin-bottom:7px}.art{margin:0;align-self:center;width:100%;max-width:480px;border-radius:12px}
  main{padding-top:19px}.toolbar{display:flex;flex-direction:column;align-items:stretch;gap:10px;margin-bottom:24px}
- .dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dates a{font-size:14px}
+ .dates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.dates a{font-size:14px}
  .search{width:100%;font-size:16px}.day h2{font-size:23px}
  .folder{gap:10px;padding:12px}.folder-info strong{font-size:14px}.folder-info small{font-size:12px;line-height:1.4}
  .open{font-size:12px;padding:9px 12px;white-space:nowrap}
@@ -65,23 +65,24 @@ main{padding:24px 0 36px}.toolbar{display:flex;gap:12px;align-items:center;justi
 <header class="top">
 
 <div class="wrap"><div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m12 1 1.8 7.2L21 4l-4.2 7.2L24 13l-7.8 1.5L21 21l-7.6-3.9L12 24l-1.7-7-7.5 4 4.1-7.5L0 13l7.1-1.9L3 4l7.2 4.2Z"/></svg> Tim Dokumentasi</div>
-<div class="intro"><div class="hero-copy"><p class="eyebrow">23–24 DESEMBER 2026</p><h1>Dokumentasi<br>Perayaan Natal 2026</h1><p class="desc">Berikut Link Google Drive dari para fotografer, Link akan diupdate secara berkala</p></div><div class="art"><img src="christmas-art-hd.webp" alt="New Me: karakter benih tumbuh dengan ornamen Natal emas" width="1448" height="1086" decoding="async" fetchpriority="high"></div></div></div>
+<div class="intro"><div class="hero-copy"><p class="eyebrow">23–25 DESEMBER 2026</p><h1>Dokumentasi<br>Perayaan Natal 2026</h1><p class="desc">Berikut Link Google Drive dari para fotografer, Link akan diupdate secara berkala</p></div><div class="art"><img src="christmas-art-hd.webp" alt="New Me: karakter benih tumbuh dengan ornamen Natal emas" width="1448" height="1086" decoding="async" fetchpriority="high"></div></div></div>
 </header>
 <main class="wrap">
 <div class="updates" id="updates" hidden><div class="updates-main"><strong>Link Terbaru</strong><span class="updates-summary" id="updates-summary"></span></div><div class="updated-time">Terakhir diperbarui: <time id="updated-time"></time></div></div>
-<div class="toolbar"><nav class="dates" aria-label="Pilih hari"><a href="#23-desember">23 Des</a><a href="#24-desember">24 Des</a></nav><input type="search" class="search" id="search" placeholder="Cari fotografer…" aria-label="Cari fotografer atau folder" autocomplete="off"></div>
+<div class="toolbar"><nav class="dates" aria-label="Pilih hari"><a href="#23-desember">23 Des</a><a href="#24-desember">24 Des</a><a href="#25-desember">25 Des</a></nav><input type="search" class="search" id="search" placeholder="Cari fotografer…" aria-label="Cari fotografer atau folder" autocomplete="off"></div>
 <section class="day" id="23-desember"><div class="dayhead"><div><div class="date-label">Rabu · Hari 01</div><h2>23 Desember</h2></div><span class="count" id="count-23" aria-live="polite">0 folder</span></div><div class="list" id="list-23"></div></section>
 <section class="day" id="24-desember"><div class="dayhead"><div><div class="date-label">Kamis · Hari 02</div><h2>24 Desember</h2></div><span class="count" id="count-24" aria-live="polite">0 folder</span></div><div class="list" id="list-24"></div></section>
-<p class="hint">Jika Google Drive meminta akses, hubungi fotografer atau Tim Dokumentasi.</p>
+<section class="day" id="25-desember"><div class="dayhead"><div><div class="date-label">Jumat · Hari 03</div><h2>25 Desember</h2></div><span class="count" id="count-25" aria-live="polite">0 folder</span></div><div class="list" id="list-25"></div></section>
+ <p class="hint">Jika Google Drive meminta akses, hubungi fotografer atau Tim Dokumentasi.</p>
 <noscript>Aktifkan JavaScript untuk melihat daftar folder.</noscript>
 </main>
 <footer class="footer wrap">Natal 2026 · Tim Dokumentasi</footer>
-<script src="folders.js?v=20261224-1326"></script>
+<script src="folders.js?v=20261225-1849"></script>
 <script>
 "use strict";
 const folderIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h5l3 3h6a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/><path d="M3 9h18"/></svg>';
 function validURL(s) { try { const u=new URL(s); return u.protocol==="https:" && u.hostname==="drive.google.com" ? u.href : null; } catch { return null; } }
-const rows=(Array.isArray(window.PHOTO_FOLDERS)?window.PHOTO_FOLDERS:[]).filter(r=>r&&["2026-12-23","2026-12-24"].includes(r.date)&&validURL(r.url)&&typeof r.photographer==="string"&&r.photographer.trim());
+const rows=(Array.isArray(window.PHOTO_FOLDERS)?window.PHOTO_FOLDERS:[]).filter(r=>r&&["2026-12-23","2026-12-24","2026-12-25"].includes(r.date)&&validURL(r.url)&&typeof r.photographer==="string"&&r.photographer.trim());
 const recentWindow=48*60*60*1000;
 const parseStamp=value=>typeof value==="string"&&Number.isFinite(Date.parse(value))?Date.parse(value):0;
 const changedAt=r=>Math.max(parseStamp(r.addedAt),parseStamp(r.updatedAt));
@@ -103,7 +104,7 @@ function render(){
  const now=Date.now();
  refreshUpdates(now);
  const search=document.getElementById("search").value.trim().toLocaleLowerCase("id");
- for(const day of ["23","24"]){
+ for(const day of ["23","24","25"]){
   const list=document.getElementById("list-"+day), all=rows.filter(r=>r.date==="2026-12-"+day).sort((a,b)=>a.photographer.localeCompare(b.photographer,"id",{sensitivity:"base"})||changedAt(b)-changedAt(a)), visible=all.filter(r=>(r.photographer+" "+(r.label||"")).toLocaleLowerCase("id").includes(search));
   document.getElementById("count-"+day).textContent=search?visible.length+" / "+all.length+" folder":all.length+" folder";
   list.replaceChildren();
