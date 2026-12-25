@@ -15,5 +15,6 @@ window.PHOTO_FOLDERS = [
   { date: "2026-12-24", photographer: "William Darmawan", label: "Christmas Day 2 - New Me - 24.12.26 - Wede", url: "https://drive.google.com/drive/folders/1TocToTjXaEmzd6sqTCEuFW-ItpQS1R-O", addedAt: "2026-12-25T07:33:59Z" },
   { date: "2026-12-24", photographer: "Clara Natashia", label: "24 Desember", url: "https://drive.google.com/drive/folders/1e9e8KB6if3GMSlvWjqipOu1xvGc904G0?usp=drive_link", addedAt: "2026-12-25T11:48:51Z" },
   { date: "2026-12-25", photographer: "Clara Natashia", label: "25 Desember", url: "https://drive.google.com/drive/folders/1V0Ho38x711cYoncf-gYuB8HTkEtsl3yZ?usp=sharing", addedAt: "2026-12-25T11:48:51Z" },
-  { date: "2026-12-23", photographer: "Novia", label: "New Me 2026 by @noviawalks", url: "https://drive.google.com/drive/folders/1YTbiZV5ytpdQIntYTtKNx9YbTS9fjG--?usp=sharing", addedAt: "2026-12-25T11:48:51Z" }
+  { date: "2026-12-23", photographer: "Novia", label: "New Me 2026 by @noviawalks", url: "https://drive.google.com/drive/folders/1YTbiZV5ytpdQIntYTtKNx9YbTS9fjG--?usp=sharing", addedAt: "2026-12-25T11:48:51Z" },
+  { date: "2026-12-25", photographer: "Kevin Ling", label: "20261225 Christmas", url: "https://drive.google.com/drive/folders/1ocGLcD432LBM835CqYYvedOaNxuife-s", addedAt: "2026-12-25T11:53:00Z" }
 ];
