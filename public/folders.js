@@ -18,5 +18,6 @@ window.PHOTO_FOLDERS = [
   { date: "2026-12-23", photographer: "Novia", label: "New Me 2026 by @noviawalks", url: "https://drive.google.com/drive/folders/1YTbiZV5ytpdQIntYTtKNx9YbTS9fjG--?usp=sharing", addedAt: "2026-12-25T11:48:51Z" },
   { date: "2026-12-25", photographer: "Kevin Ling", label: "20261225 Christmas", url: "https://drive.google.com/drive/folders/1ocGLcD432LBM835CqYYvedOaNxuife-s", addedAt: "2026-12-25T11:53:00Z" },
   { date: "2026-12-24", photographer: "Robby Artanto", label: "Natal Gkyjmb 2026", url: "https://drive.google.com/drive/folders/14K6lS3PMTINYVSL8q8m90319hh79Zm1H", addedAt: "2026-12-25T12:41:29Z" },
-  { date: "2026-12-24", photographer: "Fernando Tjen", label: "Natal GKY Mabes 24 Desember 2026", url: "https://drive.google.com/drive/folders/167UzvjN3348exP7G9XXn0xkfiUJEjDJo?usp=sharing", addedAt: "2026-12-26T02:02:48Z" }
+  { date: "2026-12-24", photographer: "Fernando Tjen", label: "Natal GKY Mabes 24 Desember 2026", url: "https://drive.google.com/drive/folders/167UzvjN3348exP7G9XXn0xkfiUJEjDJo?usp=sharing", addedAt: "2026-12-26T02:02:48Z" },
+  { date: "2026-12-24", photographer: "Crystal Gracia", label: "24 Dec", url: "https://drive.google.com/drive/folders/1kXbfh3xkw_YA-X64lbaq6dEdrNGOVkxN", addedAt: "2026-12-26T07:23:27Z" }
 ];
