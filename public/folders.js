@@ -17,5 +17,6 @@ window.PHOTO_FOLDERS = [
   { date: "2026-12-25", photographer: "Clara Natashia", label: "25 Desember", url: "https://drive.google.com/drive/folders/1V0Ho38x711cYoncf-gYuB8HTkEtsl3yZ?usp=sharing", addedAt: "2026-12-25T11:48:51Z" },
   { date: "2026-12-23", photographer: "Novia", label: "New Me 2026 by @noviawalks", url: "https://drive.google.com/drive/folders/1YTbiZV5ytpdQIntYTtKNx9YbTS9fjG--?usp=sharing", addedAt: "2026-12-25T11:48:51Z" },
   { date: "2026-12-25", photographer: "Kevin Ling", label: "20261225 Christmas", url: "https://drive.google.com/drive/folders/1ocGLcD432LBM835CqYYvedOaNxuife-s", addedAt: "2026-12-25T11:53:00Z" },
-  { date: "2026-12-24", photographer: "Robby Artanto", label: "Natal Gkyjmb 2026", url: "https://drive.google.com/drive/folders/14K6lS3PMTINYVSL8q8m90319hh79Zm1H", addedAt: "2026-12-25T12:41:29Z" }
+  { date: "2026-12-24", photographer: "Robby Artanto", label: "Natal Gkyjmb 2026", url: "https://drive.google.com/drive/folders/14K6lS3PMTINYVSL8q8m90319hh79Zm1H", addedAt: "2026-12-25T12:41:29Z" },
+  { date: "2026-12-24", photographer: "Fernando Tjen", label: "Natal GKY Mabes 24 Desember 2026", url: "https://drive.google.com/drive/folders/167UzvjN3348exP7G9XXn0xkfiUJEjDJo?usp=sharing", addedAt: "2026-12-26T02:02:48Z" }
 ];
