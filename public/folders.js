@@ -19,5 +19,9 @@ window.PHOTO_FOLDERS = [
   { date: "2026-12-25", photographer: "Kevin Ling", label: "20261225 Christmas", url: "https://drive.google.com/drive/folders/1ocGLcD432LBM835CqYYvedOaNxuife-s", addedAt: "2026-12-25T11:53:00Z" },
   { date: "2026-12-24", photographer: "Robby Artanto", label: "Natal Gkyjmb 2026", url: "https://drive.google.com/drive/folders/14K6lS3PMTINYVSL8q8m90319hh79Zm1H", addedAt: "2026-12-25T12:41:29Z" },
   { date: "2026-12-24", photographer: "Fernando Tjen", label: "Natal GKY Mabes 24 Desember 2026", url: "https://drive.google.com/drive/folders/167UzvjN3348exP7G9XXn0xkfiUJEjDJo?usp=sharing", addedAt: "2026-12-26T02:02:48Z" },
-  { date: "2026-12-24", photographer: "Crystal Gracia", label: "24 Dec", url: "https://drive.google.com/drive/folders/1kXbfh3xkw_YA-X64lbaq6dEdrNGOVkxN", addedAt: "2026-12-26T07:23:27Z" }
+  { date: "2026-12-24", photographer: "Crystal Gracia", label: "24 Dec", url: "https://drive.google.com/drive/folders/1kXbfh3xkw_YA-X64lbaq6dEdrNGOVkxN", addedAt: "2026-12-26T07:23:27Z" },
+  { date: "2026-12-13", photographer: "Jap Hendy Wijaya", label: "GKY Mabes Christmas Gladi Kotor", url: "https://drive.google.com/drive/folders/1-ZRpGvUohSUUgmgDbjoLnljXmyWPShU6?usp=sharing", addedAt: "2026-12-26T08:30:52Z" },
+  { date: "2026-12-22", photographer: "Jap Hendy Wijaya", label: "GKY Mabes Christmas Gladi Resik", url: "https://drive.google.com/drive/folders/1KezR75N3w7l2nFyvHv73FaS7sJ7nST4W?usp=sharing", addedAt: "2026-12-26T08:30:52Z" },
+  { date: "2026-12-23", photographer: "Jap Hendy Wijaya", label: "GKY Mabes Christmas 1st Night", url: "https://drive.google.com/drive/folders/1irnQ7uL3wY-lfhtlp5S2zCgcHgPDmUic?usp=sharing", addedAt: "2026-12-26T08:30:52Z" },
+  { date: "2026-12-24", photographer: "Jap Hendy Wijaya", label: "GKY Mabes Christmas 2nd Night", url: "https://drive.google.com/drive/folders/17JYFeoi9heBqSZWphqaQD6tqkkxEkLrU?usp=sharing", addedAt: "2026-12-26T08:30:52Z" }
 ];
